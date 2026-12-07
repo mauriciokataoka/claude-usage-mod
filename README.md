@@ -1,6 +1,6 @@
 # seu-uso
 
-Painel "Seu uso" na barra lateral direita do Claude: mostra o uso da sessão atual (janela de 5h) e da semana, cada um com percentual, barra de progresso e horário de reinício. A barra fica azul, amarela a partir de 65% e vermelha a partir de 85%. Também mostra uma mensagem de status e o custo estimado da sessão. Abre sozinho ao iniciar a sessão, ou com `/uso`. Os limites só existem em contas com assinatura.
+Mostra o uso do Claude na linha de status, embaixo da caixa de mensagem: a sessão atual (janela de 5h) e a semana (7 dias), cada uma com uma barra e o percentual usado, por exemplo `5h ▮▮▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ 20%    7d ▮▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ 10%`. Atualiza sozinho a cada resposta. Os limites só existem em contas com assinatura.
 
 ## Instalar
 
