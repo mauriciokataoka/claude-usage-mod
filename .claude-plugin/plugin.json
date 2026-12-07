@@ -1,0 +1,1 @@
+{ "name": "seu-uso", "version": "0.1.0", "description": "Painel 'Seu uso' com sessão atual e semana, barras e horário de reinício", "types": "./types/index.d.ts" }

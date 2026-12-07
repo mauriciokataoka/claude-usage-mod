@@ -1,0 +1,5 @@
+{
+  "name": "claude-usage-mod",
+  "owner": { "name": "mauriciokataoka" },
+  "plugins": [{ "name": "seu-uso", "source": "./" }]
+}
